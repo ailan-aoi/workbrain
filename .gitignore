@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Local downloads and per-device distribution archives
+*.tar.gz
+*.zip
+*.7z
+delivery/
+packages/
+解锁信息/
+解压密码.txt
+
+# Private server and client state, including non-default deployments
+*.key
+*.crt
+*.pem
+*.p12
+*.pfx
+config.json
+dufs.yaml
+.workbrain/
+workbrain-server/
+devices/
+share/
+outbox/
+records/
